@@ -233,6 +233,8 @@ Each rule lives in one place, so changing it changes the behaviour everywhere, a
 
 Run `npm test` after any change to see which requirements still pass.
 
+**Live site:** https://khoonkiawaz-mern.vercel.app (demo accounts and password under [Demo accounts](#demo-accounts)) · **Repository:** https://github.com/zaynaqasim/khoonkiawaz-mern
+
 ## Git workflow
 
 - `main` always holds working code. Each member works on a feature branch and merges through a pull request reviewed by another member.
